@@ -77,12 +77,12 @@ describe, so they survive a re-trace. What the `.notes` file holds:
 
 | | |
 |---|---|
-| [Getting started](docs/GETTING-STARTED.md) | what you need and what each command does |
+| [Getting started](docs/UNDER-THE-HOOD.md) | what you need and what each command does |
 | [The game](docs/THE-GAME.md) | Babyland Park, and the two questions before you play |
-| [The cartridge](docs/THE-CARTRIDGE.md) | the header, the memory map and how the drawings are stored |
-| [The code](docs/THE-CODE.md) | the interrupt, the dispatcher and the sound |
-| [Findings](docs/FINDINGS.md) | what the binary says |
-| [In the emulator](docs/IN-THE-EMULATOR.md) | what was checked by running it |
-| [Open questions](docs/OPEN-QUESTIONS.md) | what is still not settled |
+| [The cartridge](docs/UNDER-THE-HOOD.md) | the header, the memory map and how the drawings are stored |
+| [The code](docs/UNDER-THE-HOOD.md) | the interrupt, the dispatcher and the sound |
+| [Findings](docs/CURIOSITIES.md) | what the binary says |
+| [In the emulator](docs/UNDER-THE-HOOD.md) | what was checked by running it |
+| [Open questions](docs/CURIOSITIES.md) | what is still not settled |
 
 See `LEGAL-NOTICE.md`.

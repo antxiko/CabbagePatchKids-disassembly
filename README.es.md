@@ -78,12 +78,12 @@ describen, asi que sobreviven a un retrazado. Lo que hay en el `.notes`:
 
 | | |
 |---|---|
-| [Empezar](docs/es/EMPEZAR.md) | lo que hace falta y que hace cada orden |
+| [Empezar](docs/es/POR-DENTRO.md) | lo que hace falta y que hace cada orden |
 | [El juego](docs/es/EL-JUEGO.md) | Babyland Park, y las dos preguntas de antes de jugar |
-| [El cartucho](docs/es/EL-CARTUCHO.md) | la cabecera, el mapa de memoria y como se guardan los dibujos |
-| [El codigo](docs/es/EL-CODIGO.md) | la interrupcion, el despachador y el sonido |
-| [Hallazgos](docs/es/HALLAZGOS.md) | lo que dice el binario |
-| [En el emulador](docs/es/EN-EL-EMULADOR.md) | lo que se comprobo haciendolo correr |
-| [Preguntas abiertas](docs/es/PREGUNTAS-ABIERTAS.md) | lo que sigue sin cerrar |
+| [El cartucho](docs/es/POR-DENTRO.md) | la cabecera, el mapa de memoria y como se guardan los dibujos |
+| [El codigo](docs/es/POR-DENTRO.md) | la interrupcion, el despachador y el sonido |
+| [Hallazgos](docs/es/CURIOSIDADES.md) | lo que dice el binario |
+| [En el emulador](docs/es/POR-DENTRO.md) | lo que se comprobo haciendolo correr |
+| [Preguntas abiertas](docs/es/CURIOSIDADES.md) | lo que sigue sin cerrar |
 
 Ver `AVISO-LEGAL.md`.
